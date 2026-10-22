@@ -1,0 +1,11 @@
+{
+  "test": "RMT stopped at context boundary; expected gate LOW",
+  "packed_values_counts": [
+    [
+      255,
+      24000000
+    ]
+  ],
+  "D0_edges": 0,
+  "D0_high_fraction": 1.0
+}

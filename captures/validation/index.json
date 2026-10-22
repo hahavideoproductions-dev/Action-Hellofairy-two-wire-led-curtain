@@ -1,0 +1,122 @@
+[
+  {
+    "name": "c3_gate_reference_12mhz",
+    "file": "captures/validation/c3_gate_reference_12mhz.sr",
+    "polarity": "gate",
+    "probe": "GPIO4",
+    "channel_bit": 0,
+    "conditions": "curtain disconnected",
+    "analysis": "evidence/validation/c3_gate_reference_12mhz.json",
+    "sha256": "a3bc2425150371b487ddbc5eb0fc4edcf444dc77b3635b4a38eae2f64c0e170a"
+  },
+  {
+    "name": "c3_gate_heart_12mhz",
+    "file": "captures/validation/c3_gate_heart_12mhz.sr",
+    "polarity": "gate",
+    "probe": "GPIO4",
+    "channel_bit": 0,
+    "conditions": "curtain disconnected",
+    "analysis": "evidence/validation/c3_gate_heart_12mhz.json",
+    "sha256": "101299004b20cfa6994c1be8f63cf6268a3d7d32270f7ec8275962b6553d9032"
+  },
+  {
+    "name": "c3_web_1",
+    "file": "captures/validation/c3_web_1.sr",
+    "polarity": "gate",
+    "probe": "GPIO4",
+    "channel_bit": 0,
+    "conditions": "curtain disconnected; phone connected",
+    "analysis": "evidence/validation/c3_web_1.json",
+    "sha256": "f71b32f945ad27034d9fa2924eea1e81ce51c6880a086018a8dae934eb45af38"
+  },
+  {
+    "name": "c3_web_2",
+    "file": "captures/validation/c3_web_2.sr",
+    "polarity": "gate",
+    "probe": "GPIO4",
+    "channel_bit": 0,
+    "conditions": "curtain disconnected; phone connected",
+    "analysis": "evidence/validation/c3_web_2.json",
+    "sha256": "054151676710b0195e931967b9174c6a74c5d4529d5b78ef5595af8d246e819d"
+  },
+  {
+    "name": "c3_web_3",
+    "file": "captures/validation/c3_web_3.sr",
+    "polarity": "gate",
+    "probe": "GPIO4",
+    "channel_bit": 0,
+    "conditions": "curtain disconnected; phone connected",
+    "analysis": "evidence/validation/c3_web_3.json",
+    "sha256": "350bb6b031f147322ea0271ab0af444f5e3e7ea89c4376267311cd687d74b2a6"
+  },
+  {
+    "name": "c3_gpio5_reference_24mhz",
+    "file": "captures/validation/c3_gpio5_reference_24mhz.sr",
+    "polarity": "gate",
+    "probe": "MOSFET gate driven by GPIO5",
+    "channel_bit": 0,
+    "conditions": "curtain disconnected",
+    "analysis": "evidence/validation/c3_gpio5_reference_24mhz.json",
+    "sha256": "71c46a2212e56af8c7f80658e9571790b3a6b2f22dcc89f9b849208ead396c6f"
+  },
+  {
+    "name": "c3_gpio5_heart_24mhz",
+    "file": "captures/validation/c3_gpio5_heart_24mhz.sr",
+    "polarity": "gate",
+    "probe": "MOSFET gate driven by GPIO5",
+    "channel_bit": 0,
+    "conditions": "curtain disconnected",
+    "analysis": "evidence/validation/c3_gpio5_heart_24mhz.json",
+    "sha256": "b198975c8f9645ba5dafabfa9b01f9c51f1693cff44005bc3af4b4b1862032ea"
+  },
+  {
+    "name": "c3_bad_power_gate",
+    "file": "captures/validation/c3_bad_power_gate.sr",
+    "polarity": "gate",
+    "probe": "MOSFET gate driven by GPIO5",
+    "channel_bit": 0,
+    "conditions": "curtain connected; supply sag; generated red",
+    "analysis": "evidence/validation/c3_bad_power_gate.json",
+    "sha256": "327f1835c933a6d61a4ebd03443f8994cc05eebf95e90f56a635db86fd6d594e"
+  },
+  {
+    "name": "c3_bad_power_drain",
+    "file": "captures/validation/c3_bad_power_drain.sr",
+    "polarity": "drain",
+    "probe": "L1- / MOSFET drain",
+    "channel_bit": 0,
+    "conditions": "curtain connected; supply sag; WiFi off; original red",
+    "analysis": "evidence/validation/c3_bad_power_drain.json",
+    "sha256": "6b93028658acfb90b26c6c27573f5331329c9139670e3effdb4d4ede3925a739"
+  },
+  {
+    "name": "c3_bad_power_drain_stopped",
+    "file": "captures/validation/c3_bad_power_drain_stopped.sr",
+    "polarity": "drain",
+    "probe": "L1- / MOSFET drain",
+    "channel_bit": 0,
+    "conditions": "curtain connected; output stopped",
+    "analysis": "evidence/validation/c3_bad_power_drain_stopped.json",
+    "sha256": "2f21e4e8cccc09715a138022710e047aa5af8e6684482edb649dd28640726b79"
+  },
+  {
+    "name": "c3_bad_power_drain_gap",
+    "file": "captures/validation/c3_bad_power_drain_gap.sr",
+    "polarity": "drain",
+    "probe": "L1- / MOSFET drain",
+    "channel_bit": 0,
+    "conditions": "curtain connected; one intentional 100ms gate-LOW gap",
+    "analysis": "evidence/validation/c3_bad_power_drain_gap.json",
+    "sha256": "f3384749eec056717c2394a5aa199897b704a398474d951a6a27e9147d660a07"
+  },
+  {
+    "name": "esp32_phone_raw",
+    "file": "captures/validation/esp32_phone_raw.sr",
+    "polarity": "drain",
+    "probe": "L1- / MOSFET drain",
+    "channel_bit": 0,
+    "conditions": "classic V13 phone test; raw glitches; not a clean timing pass",
+    "analysis": "evidence/validation/esp32_phone_raw.json",
+    "sha256": "60294c2d2526bd2982b7d1af39b9548e47fd42f805e82f1befe3afef02a95ca6"
+  }
+]

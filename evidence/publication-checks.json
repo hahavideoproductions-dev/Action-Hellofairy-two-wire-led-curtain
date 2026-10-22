@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "original_archives": 9,
+  "complete_original_frames": 115,
+  "matching_short_prefixes": 114,
+  "passing_c3_raw_gate_captures_reproduced": 7,
+  "firmware_copies_byte_identical": false,
+  "source_and_ideal_refill_checks": "passed",
+  "documented_cli_examples": "passed",
+  "no_signal_false_pass_regression": "passed",
+  "markdown_local_links": "passed",
+  "selected_privacy_scan": "passed",
+  "sr_archive_integrity": "passed",
+  "scope": "Offline publication and security verification; full builds compiled but no firmware flashed or new hardware test performed",
+  "protected_timing_protocol_rendering_code_unchanged": true,
+  "wifi_only_publication_hardening": "Explicit verified WPA2 plus ignored local configuration; original/publication hashes recorded"
+}

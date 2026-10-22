@@ -1,0 +1,15 @@
+{
+  "raw_sha256": "5383fda6f50b71a4f6f92a28dc95f69cd7d9c4995959a1354ba6ea582dc9c08e",
+  "physical_probe": "MOSFET drain / curtain L1-, curtain connected",
+  "polarity": "Measured drain, analysis gate = drain XOR 1",
+  "sample_rate": 24000000,
+  "duration_seconds": 2,
+  "full_frames": 0,
+  "unexpected_blocks": 0,
+  "short_gate_runs_under_250ns": 0,
+  "all_recognized_full_frames_exact_red": false,
+  "max_full_frame_edge_residual_us": null,
+  "firmware_status": "V13 | mode=0 original red | RUNNING | policy=MEASURED_CONTEXT | cycles ENCODED=3\nGaps ENCODED=0 pending=0 | policy persists through r and mode digits\nRGB level=31/31 | mapping=PHYSICAL columns right-to-left, top-to-bottom | generation ENCODED=0 pending=0 | animation step=0\n",
+  "blocks": [],
+  "note": "No filtering. No visual inference. Full frames with extra transitions are unexpected blocks."
+}

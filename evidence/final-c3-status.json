@@ -1,0 +1,24 @@
+{
+  "status": "functionally_validated",
+  "target": "ESP32-C3 SuperMini",
+  "gpio": 5,
+  "arduino_esp32": "3.3.12",
+  "fqbn": "esp32:esp32:esp32c3:CDCOnBoot=cdc,FlashMode=dio,FlashSize=4M,PartitionScheme=default",
+  "rmt_resolution_hz": 40000000,
+  "rmt_symbols": 96,
+  "rmt_dma": false,
+  "original_v13_unchanged": true,
+  "timing_encoder_protocol_mapping_patterns_web_headers_preserved": true,
+  "wifi_tx_power_setting": "WIFI_POWER_8_5dBm",
+  "final_app_sha256": "50219bdf64620b16aa6f5d130353b94f62aa243b60e6033a0d560d97f106f332",
+  "final_hardware_test": "User confirmed colors, effects and control work on stable 5 V MacBook USB-C supply",
+  "power_fault_observed": "Previous PC USB route dropped to 4.28-4.32 V under curtain load",
+  "limitations": [
+    "Short captures and user functional confirmation; no long-duration soak test",
+    "No final drain capture on stable supply",
+    "C3 has single core and no RMT DMA; avoid flash writes during streaming"
+  ],
+  "record_scope": "Historical hardware-validated firmware before WiFi-only publication hardening; app hash does not identify a newly compiled publication image",
+  "publication_wifi_hardening_hardware_retested": false,
+  "working_controller_modified_by_publication_review": false
+}

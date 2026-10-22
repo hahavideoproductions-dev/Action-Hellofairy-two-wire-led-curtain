@@ -1,0 +1,49 @@
+{
+  "dimensions": {
+    "columns": 20,
+    "rows": 20
+  },
+  "operator_coordinates": "columns 1..20 left to right; rows 1..20 top to bottom; viewed from operator's current front side",
+  "software_coordinates": "x=column-1; y=row-1",
+  "confirmed_positions": [
+    {
+      "protocol_address": 0,
+      "column": 20,
+      "row": 1,
+      "x": 19,
+      "y": 0,
+      "evidence": "User explicitly confirmed: rechts boven eerste led",
+      "pattern": "V10 original mode 2"
+    },
+    {
+      "protocol_address": 399,
+      "column": 1,
+      "row": 20,
+      "x": 0,
+      "y": 19,
+      "evidence": "User confirmed: helemaal links onderste led",
+      "pattern": "V10 original mode 3"
+    }
+  ],
+  "unconfirmed": [
+    "Individual electrical verification of every pixel has not been performed"
+  ],
+  "power_observations": {
+    "usb_only_5v_pin_measured_V": 4.22,
+    "usb_only_visible_result": "red/white instead of reference blue",
+    "external_adapter_enabled_5v_pin_measured_V": 4.9,
+    "external_adapter_enabled_visible_result": "blue and one red marker restored",
+    "power_input_isolation": "breakoutboard model and USB/external isolation not verified"
+  },
+  "mapping": {
+    "formula": "address = (19 - x) * 20 + y",
+    "origin": "top-left",
+    "x_direction": "right",
+    "y_direction": "down",
+    "strand_order": "right-to-left",
+    "within_strand": "top-to-bottom on every strand",
+    "serpentine": false,
+    "validation": "Operator confirmed 20-address RGB bands are uniform vertical strands, red/green/blue from right; then confirmed V10 moving comet follows the expected path",
+    "validation_type": "visual operator confirmation; not individual electrical verification of all 400 pixels"
+  }
+}

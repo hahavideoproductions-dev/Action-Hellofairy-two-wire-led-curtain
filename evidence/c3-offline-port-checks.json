@@ -1,0 +1,44 @@
+{
+  "original_v13_unchanged": true,
+  "unchanged_files": [
+    "capture_data.h",
+    "compile_checks.h",
+    "network_config.h",
+    "pixel_patterns.h",
+    "pixel_protocol.h",
+    "replay_timing.h",
+    "web_page.h"
+  ],
+  "encoder_and_frame_update_code_identical": true,
+  "refill_half_symbols": 48,
+  "captures": [
+    {
+      "capture": "capture_red",
+      "runs": 32810,
+      "min_48_symbol_window_us": 291.325,
+      "max_edge_rounding_error_ns": 8.333333333333334
+    },
+    {
+      "capture": "capture_blue",
+      "runs": 19240,
+      "min_48_symbol_window_us": 276.15,
+      "max_edge_rounding_error_ns": 8.333333333333334
+    },
+    {
+      "capture": "capture_red_first",
+      "runs": 31702,
+      "min_48_symbol_window_us": 276.075,
+      "max_edge_rounding_error_ns": 8.333333333333334
+    },
+    {
+      "capture": "capture_red_last",
+      "runs": 32132,
+      "min_48_symbol_window_us": 281.325,
+      "max_edge_rounding_error_ns": 8.333333333333334
+    }
+  ],
+  "generated_conservative_48_symbol_lower_bound_us": 240.0,
+  "physical_timing_verified": false,
+  "note": "Offline equality cannot detect missed refill deadlines, clock error or electrical glitches.",
+  "record_scope": "Historical offline comparison of the hardware-validated C3 port with original V13, before publication-only WiFi hardening; network_config.h is now intentionally different from that baseline"
+}

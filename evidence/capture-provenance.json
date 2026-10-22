@@ -1,0 +1,65 @@
+[
+  {
+    "file": "captures/original/399 blauw 1 laatste rood.sr",
+    "sha256": "a072ea721dbe49d1953cbfe324cb66e7343b958ac842d9c7b7904aaf235cde0b",
+    "polarity": "drain",
+    "channel_bit": 0,
+    "sample_rate_hz": 12000000
+  },
+  {
+    "file": "captures/original/399 blauw 1 rood.sr",
+    "sha256": "955b2f7c64eccf18c7615f8e7b38271fd9c327ae16dc423f447fad6609c9327a",
+    "polarity": "drain",
+    "channel_bit": 0,
+    "sample_rate_hz": 12000000
+  },
+  {
+    "file": "captures/original/test led gordijn blauw.sr",
+    "sha256": "df18639c67ef5019c7e1b4e79ad0e33c968a22b10082f04e5157276208cd34ed",
+    "polarity": "drain",
+    "channel_bit": 0,
+    "sample_rate_hz": 12000000
+  },
+  {
+    "file": "captures/original/test led gordijn groen.sr",
+    "sha256": "65c6e2400d813e544e8a2a504eedc4a430cf5e183b743e8021a24b94044657c2",
+    "polarity": "drain",
+    "channel_bit": 0,
+    "sample_rate_hz": 12000000
+  },
+  {
+    "file": "captures/original/test led gordijn half rood.sr",
+    "sha256": "f2546c6eda1b7af4d20af05926f98f8e957d8f76c109561781b6f3210a27766e",
+    "polarity": "drain",
+    "channel_bit": 0,
+    "sample_rate_hz": 12000000
+  },
+  {
+    "file": "captures/original/test led gordijn kwart rood.sr",
+    "sha256": "3ac50ce59445e62576623f26c6002de8bdffd4e77dba6aaad864421804ba3272",
+    "polarity": "drain",
+    "channel_bit": 0,
+    "sample_rate_hz": 12000000
+  },
+  {
+    "file": "captures/original/test led gordijn rood 50.sr",
+    "sha256": "901c69d88acf2babff6ebff7bd4ee4947da39708ae2c20dc9312b5735816e03e",
+    "polarity": "drain",
+    "channel_bit": 0,
+    "sample_rate_hz": 12000000
+  },
+  {
+    "file": "captures/original/test led gordijn rood.sr",
+    "sha256": "1a63e4869aeac1ab4043f293041107b44073ecf523364fb8839030394ff9087e",
+    "polarity": "drain",
+    "channel_bit": 0,
+    "sample_rate_hz": 12000000
+  },
+  {
+    "file": "captures/original/test led gordijn.sr",
+    "sha256": "1eceb0f29ec3509e24819c16e75357e604119ffbf03b7a9942684002142fa716",
+    "polarity": "drain",
+    "channel_bit": 0,
+    "sample_rate_hz": 12000000
+  }
+]

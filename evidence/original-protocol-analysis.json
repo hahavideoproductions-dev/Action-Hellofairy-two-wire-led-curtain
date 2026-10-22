@@ -1,0 +1,3425 @@
+[
+  {
+    "file": "399 blauw 1 laatste rood.sr",
+    "sha256": "a072ea721dbe49d1953cbfe324cb66e7343b958ac842d9c7b7904aaf235cde0b",
+    "samples": 50000000,
+    "duration_s": 4.166666666666667,
+    "marker_LOW_us": {
+      "min": 38.75,
+      "median": 38.833333333333336,
+      "max": 38.916666666666664
+    },
+    "timing_scope": "only data in marker-bounded packets with >=16 bits",
+    "timing": {
+      "zero": {
+        "D0_HIGH_us": {
+          "min": 2.75,
+          "median": 2.9166666666666665,
+          "max": 3.0,
+          "count": 515332
+        },
+        "D0_LOW_us": {
+          "min": 2.25,
+          "median": 2.3333333333333335,
+          "max": 2.4166666666666665,
+          "count": 515332
+        },
+        "period_us": {
+          "min": 5.083333333333333,
+          "median": 5.25,
+          "max": 5.333333333333333,
+          "count": 515332
+        }
+      },
+      "one": {
+        "D0_HIGH_us": {
+          "min": 4.833333333333333,
+          "median": 4.916666666666667,
+          "max": 5.0,
+          "count": 135372
+        },
+        "D0_LOW_us": {
+          "min": 5.416666666666667,
+          "median": 5.5,
+          "max": 5.583333333333333,
+          "count": 135372
+        },
+        "period_us": {
+          "min": 10.333333333333334,
+          "median": 10.416666666666666,
+          "max": 10.5,
+          "count": 135372
+        }
+      }
+    },
+    "bounded_high_low_bit_disagreements": 0,
+    "all_high_low_bit_disagreements": 0,
+    "max_HIGH_us": 5.0,
+    "max_LOW_us": 38.916666666666664,
+    "complete_400_frames": 41,
+    "full_to_full_us": {
+      "min": 98930.75,
+      "median": 100011.16666666666,
+      "max": 101211.75
+    },
+    "bounded_pixel_counts": {
+      "400": 41,
+      "268": 3,
+      "253": 2,
+      "259": 9,
+      "260": 15,
+      "261": 2,
+      "264": 1,
+      "255": 2,
+      "258": 3,
+      "262": 1,
+      "252": 1,
+      "266": 1,
+      "267": 1
+    },
+    "bounded_headers": [
+      [
+        0,
+        1
+      ]
+    ],
+    "packets": [
+      {
+        "sample": 201688,
+        "duration_us": 60543.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 928204,
+        "duration_us": 40626.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6448,
+        "pixels": 268,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 1415724,
+        "duration_us": 60551.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 2142344,
+        "duration_us": 38327.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6088,
+        "pixels": 253,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 2603773,
+        "duration_us": 60557.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 3330467,
+        "duration_us": 39253.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 3802003,
+        "duration_us": 60550.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 4528612,
+        "duration_us": 39260.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 4999737,
+        "duration_us": 60569.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 5726576,
+        "duration_us": 39430.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 6200739,
+        "duration_us": 60553.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 6927375,
+        "duration_us": 39424.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 7400967,
+        "duration_us": 60551.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 8127587,
+        "duration_us": 39423.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 8601174,
+        "duration_us": 60549.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 9327769,
+        "duration_us": 39394.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 9801001,
+        "duration_us": 60552.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 10527630,
+        "duration_us": 39392.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 11001343,
+        "duration_us": 60531.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 11727721,
+        "duration_us": 39384.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 12200839,
+        "duration_us": 60547.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 12927411,
+        "duration_us": 40625.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6448,
+        "pixels": 268,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 13414919,
+        "duration_us": 60568.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 14141737,
+        "duration_us": 38355.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6088,
+        "pixels": 253,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 14603508,
+        "duration_us": 60594.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 15330637,
+        "duration_us": 39279.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 15802486,
+        "duration_us": 60550.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 16529096,
+        "duration_us": 39251.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 17000608,
+        "duration_us": 60562.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 17727353,
+        "duration_us": 39574.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6280,
+        "pixels": 261,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 18202743,
+        "duration_us": 60584.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 18929754,
+        "duration_us": 40047.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6352,
+        "pixels": 264,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 19411830,
+        "duration_us": 60569.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 20138658,
+        "duration_us": 38664.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6136,
+        "pixels": 255,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 20604134,
+        "duration_us": 60619.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 21331568,
+        "duration_us": 39122.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6208,
+        "pixels": 258,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 21801533,
+        "duration_us": 60575.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 22528436,
+        "duration_us": 39559.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6280,
+        "pixels": 261,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 23003650,
+        "duration_us": 60558.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 23730355,
+        "duration_us": 39244.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 24201793,
+        "duration_us": 60577.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 24928724,
+        "duration_us": 39439.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 25403001,
+        "duration_us": 60593.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 26130126,
+        "duration_us": 39299.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 26601725,
+        "duration_us": 60588.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 27328786,
+        "duration_us": 39410.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 27802715,
+        "duration_us": 60574.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 28529613,
+        "duration_us": 39423.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 29003193,
+        "duration_us": 60558.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 29729898,
+        "duration_us": 39417.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 30203410,
+        "duration_us": 60558.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 30930117,
+        "duration_us": 39250.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 31401620,
+        "duration_us": 60553.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 32128257,
+        "duration_us": 39421.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 32601813,
+        "duration_us": 60577.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 33328748,
+        "duration_us": 39696.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6304,
+        "pixels": 262,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 33806108,
+        "duration_us": 60574.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 34532999,
+        "duration_us": 39130.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6208,
+        "pixels": 258,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 35003063,
+        "duration_us": 60547.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 35729629,
+        "duration_us": 39417.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 36203138,
+        "duration_us": 60575.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 36930041,
+        "duration_us": 40636.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6448,
+        "pixels": 268,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 37417679,
+        "duration_us": 60587.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 38144728,
+        "duration_us": 38218.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6064,
+        "pixels": 252,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 38604848,
+        "duration_us": 60575.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 39331756,
+        "duration_us": 39284.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 39803173,
+        "duration_us": 60588.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 40530238,
+        "duration_us": 39413.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 41004197,
+        "duration_us": 60565.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 41730980,
+        "duration_us": 39255.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 42202547,
+        "duration_us": 60551.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 42929163,
+        "duration_us": 40319.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6400,
+        "pixels": 266,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 43414496,
+        "duration_us": 60586.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 44141529,
+        "duration_us": 38667.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6136,
+        "pixels": 255,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 44607034,
+        "duration_us": 60574.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 45333933,
+        "duration_us": 39126.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6208,
+        "pixels": 258,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 45803945,
+        "duration_us": 60580.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 46530907,
+        "duration_us": 39421.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 47004462,
+        "duration_us": 60574.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 47731357,
+        "duration_us": 39401.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 48204678,
+        "duration_us": 60564.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 48931452,
+        "duration_us": 40501.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6424,
+        "pixels": 267,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      }
+    ]
+  },
+  {
+    "file": "399 blauw 1 rood.sr",
+    "sha256": "955b2f7c64eccf18c7615f8e7b38271fd9c327ae16dc423f447fad6609c9327a",
+    "samples": 38863360,
+    "duration_s": 3.2386133333333333,
+    "marker_LOW_us": {
+      "min": 38.75,
+      "median": 38.833333333333336,
+      "max": 39.0
+    },
+    "timing_scope": "only data in marker-bounded packets with >=16 bits",
+    "timing": {
+      "zero": {
+        "D0_HIGH_us": {
+          "min": 2.75,
+          "median": 2.9166666666666665,
+          "max": 3.0,
+          "count": 401670
+        },
+        "D0_LOW_us": {
+          "min": 2.25,
+          "median": 2.3333333333333335,
+          "max": 2.4166666666666665,
+          "count": 401670
+        },
+        "period_us": {
+          "min": 5.083333333333333,
+          "median": 5.25,
+          "max": 5.333333333333333,
+          "count": 401670
+        }
+      },
+      "one": {
+        "D0_HIGH_us": {
+          "min": 4.833333333333333,
+          "median": 4.916666666666667,
+          "max": 5.0,
+          "count": 105514
+        },
+        "D0_LOW_us": {
+          "min": 5.416666666666667,
+          "median": 5.5,
+          "max": 5.583333333333333,
+          "count": 105514
+        },
+        "period_us": {
+          "min": 10.333333333333334,
+          "median": 10.416666666666666,
+          "max": 10.5,
+          "count": 105514
+        }
+      }
+    },
+    "bounded_high_low_bit_disagreements": 0,
+    "all_high_low_bit_disagreements": 1,
+    "max_HIGH_us": 5.0,
+    "max_LOW_us": 39.0,
+    "complete_400_frames": 32,
+    "full_to_full_us": {
+      "min": 99639.66666666667,
+      "median": 99984.5,
+      "max": 100499.91666666667
+    },
+    "bounded_pixel_counts": {
+      "255": 1,
+      "400": 32,
+      "259": 20,
+      "260": 7,
+      "258": 2,
+      "262": 1,
+      "257": 1
+    },
+    "bounded_headers": [
+      [
+        0,
+        1
+      ]
+    ],
+    "packets": [
+      {
+        "sample": 423676,
+        "duration_us": 38685.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6136,
+        "pixels": 255,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 889408,
+        "duration_us": 60589.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 1616481,
+        "duration_us": 39281.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 2088363,
+        "duration_us": 60615.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 2815751,
+        "duration_us": 39305.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 3287922,
+        "duration_us": 60637.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 4015569,
+        "duration_us": 39305.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 4487736,
+        "duration_us": 60599.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 5214928,
+        "duration_us": 39297.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 5686995,
+        "duration_us": 60636.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 6414633,
+        "duration_us": 39309.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 6886352,
+        "duration_us": 60623.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 7613829,
+        "duration_us": 39464.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 8088402,
+        "duration_us": 60635.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 8816028,
+        "duration_us": 39443.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 9289853,
+        "duration_us": 60601.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 10017066,
+        "duration_us": 39280.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 10488927,
+        "duration_us": 60594.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 11216055,
+        "duration_us": 39285.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 11687983,
+        "duration_us": 60599.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 12415175,
+        "duration_us": 39453.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 12889119,
+        "duration_us": 60613.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 13616483,
+        "duration_us": 39288.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 14088447,
+        "duration_us": 60597.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 14815612,
+        "duration_us": 39436.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 15289347,
+        "duration_us": 60616.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 16016747,
+        "duration_us": 39302.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 16488874,
+        "duration_us": 60635.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 17216500,
+        "duration_us": 39310.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 17688721,
+        "duration_us": 60629.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 18416275,
+        "duration_us": 39461.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 18890314,
+        "duration_us": 60646.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 19618073,
+        "duration_us": 39162.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6208,
+        "pixels": 258,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 20088520,
+        "duration_us": 60651.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 20816336,
+        "duration_us": 39765.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6304,
+        "pixels": 262,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 21294519,
+        "duration_us": 60640.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 22022203,
+        "duration_us": 38999.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6184,
+        "pixels": 257,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 22490195,
+        "duration_us": 60613.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 23217554,
+        "duration_us": 39318.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 23689872,
+        "duration_us": 60660.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 24417795,
+        "duration_us": 39348.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 24889980,
+        "duration_us": 60668.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 25617997,
+        "duration_us": 39313.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 26090261,
+        "duration_us": 60616.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 26817659,
+        "duration_us": 39308.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 27289867,
+        "duration_us": 60637.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 28017517,
+        "duration_us": 39309.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 28489734,
+        "duration_us": 60622.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 29217201,
+        "duration_us": 39299.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 29689298,
+        "duration_us": 60637.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 30416948,
+        "duration_us": 39308.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 30889146,
+        "duration_us": 60653.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 31616992,
+        "duration_us": 39309.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 32089205,
+        "duration_us": 60663.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 32817169,
+        "duration_us": 39316.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 33289466,
+        "duration_us": 60634.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 34017075,
+        "duration_us": 39321.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6232,
+        "pixels": 259,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 34488928,
+        "duration_us": 60640.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 35216613,
+        "duration_us": 39478.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 35691357,
+        "duration_us": 60630.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 36418918,
+        "duration_us": 39165.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6208,
+        "pixels": 258,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 36888905,
+        "duration_us": 60618.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 37616325,
+        "duration_us": 39470.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6256,
+        "pixels": 260,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 38090470,
+        "duration_us": 60697.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      }
+    ]
+  },
+  {
+    "file": "test led gordijn blauw.sr",
+    "sha256": "df18639c67ef5019c7e1b4e79ad0e33c968a22b10082f04e5157276208cd34ed",
+    "samples": 1000000,
+    "duration_s": 0.08333333333333333,
+    "marker_LOW_us": {
+      "min": 38.833333333333336,
+      "median": 38.916666666666664,
+      "max": 38.916666666666664
+    },
+    "timing_scope": "only data in marker-bounded packets with >=16 bits",
+    "timing": {
+      "zero": {
+        "D0_HIGH_us": {
+          "min": 2.8333333333333335,
+          "median": 2.9166666666666665,
+          "max": 3.0,
+          "count": 8015
+        },
+        "D0_LOW_us": {
+          "min": 2.25,
+          "median": 2.3333333333333335,
+          "max": 2.4166666666666665,
+          "count": 8015
+        },
+        "period_us": {
+          "min": 5.166666666666667,
+          "median": 5.25,
+          "max": 5.333333333333333,
+          "count": 8015
+        }
+      },
+      "one": {
+        "D0_HIGH_us": {
+          "min": 4.833333333333333,
+          "median": 4.916666666666667,
+          "max": 5.0,
+          "count": 1601
+        },
+        "D0_LOW_us": {
+          "min": 5.416666666666667,
+          "median": 5.5,
+          "max": 5.583333333333333,
+          "count": 1601
+        },
+        "period_us": {
+          "min": 10.333333333333334,
+          "median": 10.416666666666666,
+          "max": 10.5,
+          "count": 1601
+        }
+      }
+    },
+    "bounded_high_low_bit_disagreements": 0,
+    "all_high_low_bit_disagreements": 0,
+    "max_HIGH_us": 5.0,
+    "max_LOW_us": 38.916666666666664,
+    "complete_400_frames": 1,
+    "full_to_full_us": null,
+    "bounded_pixel_counts": {
+      "400": 1
+    },
+    "bounded_headers": [
+      [
+        0,
+        1
+      ]
+    ],
+    "packets": [
+      {
+        "sample": 182442,
+        "duration_us": 58569.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      }
+    ]
+  },
+  {
+    "file": "test led gordijn groen.sr",
+    "sha256": "65c6e2400d813e544e8a2a504eedc4a430cf5e183b743e8021a24b94044657c2",
+    "samples": 1000000,
+    "duration_s": 0.08333333333333333,
+    "marker_LOW_us": {
+      "min": 38.833333333333336,
+      "median": 38.833333333333336,
+      "max": 38.833333333333336
+    },
+    "timing_scope": "only data in marker-bounded packets with >=16 bits",
+    "timing": {
+      "zero": {},
+      "one": {}
+    },
+    "bounded_high_low_bit_disagreements": 0,
+    "all_high_low_bit_disagreements": 1,
+    "max_HIGH_us": 5.0,
+    "max_LOW_us": 38.833333333333336,
+    "complete_400_frames": 0,
+    "full_to_full_us": null,
+    "bounded_pixel_counts": {},
+    "bounded_headers": [],
+    "packets": []
+  },
+  {
+    "file": "test led gordijn half rood.sr",
+    "sha256": "f2546c6eda1b7af4d20af05926f98f8e957d8f76c109561781b6f3210a27766e",
+    "samples": 1000000,
+    "duration_s": 0.08333333333333333,
+    "marker_LOW_us": {
+      "min": 38.75,
+      "median": 38.833333333333336,
+      "max": 38.833333333333336
+    },
+    "timing_scope": "only data in marker-bounded packets with >=16 bits",
+    "timing": {
+      "zero": {
+        "D0_HIGH_us": {
+          "min": 2.75,
+          "median": 2.8333333333333335,
+          "max": 2.9166666666666665,
+          "count": 6504
+        },
+        "D0_LOW_us": {
+          "min": 2.3333333333333335,
+          "median": 2.3333333333333335,
+          "max": 2.4166666666666665,
+          "count": 6504
+        },
+        "period_us": {
+          "min": 5.083333333333333,
+          "median": 5.25,
+          "max": 5.333333333333333,
+          "count": 6504
+        }
+      },
+      "one": {
+        "D0_HIGH_us": {
+          "min": 4.75,
+          "median": 4.833333333333333,
+          "max": 4.916666666666667,
+          "count": 928
+        },
+        "D0_LOW_us": {
+          "min": 5.5,
+          "median": 5.583333333333333,
+          "max": 5.666666666666667,
+          "count": 928
+        },
+        "period_us": {
+          "min": 10.333333333333334,
+          "median": 10.416666666666666,
+          "max": 10.5,
+          "count": 928
+        }
+      }
+    },
+    "bounded_high_low_bit_disagreements": 0,
+    "all_high_low_bit_disagreements": 0,
+    "max_HIGH_us": 4.916666666666667,
+    "max_LOW_us": 38.833333333333336,
+    "complete_400_frames": 0,
+    "full_to_full_us": null,
+    "bounded_pixel_counts": {
+      "309": 1
+    },
+    "bounded_headers": [
+      [
+        0,
+        1
+      ]
+    ],
+    "packets": [
+      {
+        "sample": 168104,
+        "duration_us": 43620.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 7432,
+        "pixels": 309,
+        "residual_bits": 0,
+        "matches_full_prefix": null
+      }
+    ]
+  },
+  {
+    "file": "test led gordijn kwart rood.sr",
+    "sha256": "3ac50ce59445e62576623f26c6002de8bdffd4e77dba6aaad864421804ba3272",
+    "samples": 1000000,
+    "duration_s": 0.08333333333333333,
+    "marker_LOW_us": {
+      "min": 38.833333333333336,
+      "median": 38.916666666666664,
+      "max": 38.916666666666664
+    },
+    "timing_scope": "only data in marker-bounded packets with >=16 bits",
+    "timing": {
+      "zero": {
+        "D0_HIGH_us": {
+          "min": 2.75,
+          "median": 2.8333333333333335,
+          "max": 2.9166666666666665,
+          "count": 6504
+        },
+        "D0_LOW_us": {
+          "min": 2.3333333333333335,
+          "median": 2.4166666666666665,
+          "max": 2.5,
+          "count": 6504
+        },
+        "period_us": {
+          "min": 5.083333333333333,
+          "median": 5.25,
+          "max": 5.333333333333333,
+          "count": 6504
+        }
+      },
+      "one": {
+        "D0_HIGH_us": {
+          "min": 4.75,
+          "median": 4.833333333333333,
+          "max": 4.916666666666667,
+          "count": 928
+        },
+        "D0_LOW_us": {
+          "min": 5.583333333333333,
+          "median": 5.583333333333333,
+          "max": 5.666666666666667,
+          "count": 928
+        },
+        "period_us": {
+          "min": 10.333333333333334,
+          "median": 10.416666666666666,
+          "max": 10.5,
+          "count": 928
+        }
+      }
+    },
+    "bounded_high_low_bit_disagreements": 0,
+    "all_high_low_bit_disagreements": 0,
+    "max_HIGH_us": 4.916666666666667,
+    "max_LOW_us": 38.916666666666664,
+    "complete_400_frames": 0,
+    "full_to_full_us": null,
+    "bounded_pixel_counts": {
+      "309": 1
+    },
+    "bounded_headers": [
+      [
+        0,
+        1
+      ]
+    ],
+    "packets": [
+      {
+        "sample": 154760,
+        "duration_us": 43616.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 7432,
+        "pixels": 309,
+        "residual_bits": 0,
+        "matches_full_prefix": null
+      }
+    ]
+  },
+  {
+    "file": "test led gordijn rood 50.sr",
+    "sha256": "901c69d88acf2babff6ebff7bd4ee4947da39708ae2c20dc9312b5735816e03e",
+    "samples": 50000000,
+    "duration_s": 4.166666666666667,
+    "marker_LOW_us": {
+      "min": 38.75,
+      "median": 38.833333333333336,
+      "max": 38.916666666666664
+    },
+    "timing_scope": "only data in marker-bounded packets with >=16 bits",
+    "timing": {
+      "zero": {
+        "D0_HIGH_us": {
+          "min": 2.8333333333333335,
+          "median": 2.9166666666666665,
+          "max": 3.0,
+          "count": 560970
+        },
+        "D0_LOW_us": {
+          "min": 2.25,
+          "median": 2.3333333333333335,
+          "max": 2.4166666666666665,
+          "count": 560970
+        },
+        "period_us": {
+          "min": 5.083333333333333,
+          "median": 5.25,
+          "max": 5.333333333333333,
+          "count": 560970
+        }
+      },
+      "one": {
+        "D0_HIGH_us": {
+          "min": 4.833333333333333,
+          "median": 4.916666666666667,
+          "max": 5.0,
+          "count": 112030
+        },
+        "D0_LOW_us": {
+          "min": 5.416666666666667,
+          "median": 5.5,
+          "max": 5.583333333333333,
+          "count": 112030
+        },
+        "period_us": {
+          "min": 10.333333333333334,
+          "median": 10.416666666666666,
+          "max": 10.5,
+          "count": 112030
+        }
+      }
+    },
+    "bounded_high_low_bit_disagreements": 0,
+    "all_high_low_bit_disagreements": 1,
+    "max_HIGH_us": 5.0,
+    "max_LOW_us": 38.916666666666664,
+    "complete_400_frames": 41,
+    "full_to_full_us": {
+      "min": 99767.91666666667,
+      "median": 99985.29166666667,
+      "max": 100229.75
+    },
+    "bounded_pixel_counts": {
+      "400": 41,
+      "282": 14,
+      "281": 4,
+      "284": 6,
+      "283": 17
+    },
+    "bounded_headers": [
+      [
+        0,
+        1
+      ]
+    ],
+    "packets": [
+      {
+        "sample": 474365,
+        "duration_us": 58517.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 1176577,
+        "duration_us": 41312.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 1673827,
+        "duration_us": 58541.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 2376325,
+        "duration_us": 41143.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6760,
+        "pixels": 281,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 2871042,
+        "duration_us": 58534.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 3573451,
+        "duration_us": 41605.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6832,
+        "pixels": 284,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 4072718,
+        "duration_us": 58534.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 4775128,
+        "duration_us": 41439.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 5273901,
+        "duration_us": 58519.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 5976136,
+        "duration_us": 41455.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 6473596,
+        "duration_us": 58511.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 7175737,
+        "duration_us": 41297.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 7672305,
+        "duration_us": 58513.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 8374470,
+        "duration_us": 41424.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 8871569,
+        "duration_us": 58512.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 9573715,
+        "duration_us": 41592.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6832,
+        "pixels": 284,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 10074326,
+        "duration_us": 58553.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 10776962,
+        "duration_us": 41287.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 11273910,
+        "duration_us": 58496.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 11975867,
+        "duration_us": 41438.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 12474627,
+        "duration_us": 58528.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 13176972,
+        "duration_us": 41313.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 13674235,
+        "duration_us": 58578.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 14377177,
+        "duration_us": 41160.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6760,
+        "pixels": 281,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 14872105,
+        "duration_us": 58527.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 15574437,
+        "duration_us": 41597.583333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6832,
+        "pixels": 284,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 16073608,
+        "duration_us": 58520.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 16775859,
+        "duration_us": 41439.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 17274638,
+        "duration_us": 58516.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 17976833,
+        "duration_us": 41439.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 18474101,
+        "duration_us": 58543.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 19176625,
+        "duration_us": 41315.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 19673417,
+        "duration_us": 58565.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 20376203,
+        "duration_us": 41475.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 20873907,
+        "duration_us": 58528.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 21576251,
+        "duration_us": 41299.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 22072852,
+        "duration_us": 58519.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 22775086,
+        "duration_us": 41590.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6832,
+        "pixels": 284,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 23274170,
+        "duration_us": 58518.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 23976395,
+        "duration_us": 41429.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 24475047,
+        "duration_us": 58514.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 25177218,
+        "duration_us": 41436.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 25674460,
+        "duration_us": 58521.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 26376714,
+        "duration_us": 41319.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 26873550,
+        "duration_us": 58533.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 27575948,
+        "duration_us": 41444.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 28073276,
+        "duration_us": 58559.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 28775989,
+        "duration_us": 41326.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 29272908,
+        "duration_us": 58575.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 29975809,
+        "duration_us": 41478.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 30473553,
+        "duration_us": 58577.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 31176482,
+        "duration_us": 41341.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 31673586,
+        "duration_us": 58534.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 32375995,
+        "duration_us": 41587.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6832,
+        "pixels": 284,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 32875040,
+        "duration_us": 58534.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 33577451,
+        "duration_us": 41463.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 34076511,
+        "duration_us": 58572.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 34779375,
+        "duration_us": 41337.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 35276934,
+        "duration_us": 58571.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 35979789,
+        "duration_us": 41175.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6760,
+        "pixels": 281,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 36474896,
+        "duration_us": 58581.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 37177872,
+        "duration_us": 41490.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 37675761,
+        "duration_us": 58560.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 38378492,
+        "duration_us": 41305.5,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 38875158,
+        "duration_us": 58530.333333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 39577522,
+        "duration_us": 41463.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 40075079,
+        "duration_us": 58535.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 40777499,
+        "duration_us": 41302.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 41274127,
+        "duration_us": 58514.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 41976297,
+        "duration_us": 41586.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6832,
+        "pixels": 284,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 42475330,
+        "duration_us": 58536.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 43177772,
+        "duration_us": 41445.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 43676624,
+        "duration_us": 58543.916666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 44379151,
+        "duration_us": 41299.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 44876241,
+        "duration_us": 58534.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 45578651,
+        "duration_us": 41459.833333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 46077672,
+        "duration_us": 58553.666666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 46780316,
+        "duration_us": 41329.25,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6784,
+        "pixels": 282,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 47277770,
+        "duration_us": 58541.166666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 47980264,
+        "duration_us": 41167.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6760,
+        "pixels": 281,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 48475270,
+        "duration_us": 58548.083333333336,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 9616,
+        "pixels": 400,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      },
+      {
+        "sample": 49177847,
+        "duration_us": 41464.416666666664,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": true
+      }
+    ]
+  },
+  {
+    "file": "test led gordijn rood.sr",
+    "sha256": "1a63e4869aeac1ab4043f293041107b44073ecf523364fb8839030394ff9087e",
+    "samples": 1000000,
+    "duration_s": 0.08333333333333333,
+    "marker_LOW_us": {
+      "min": 38.75,
+      "median": 38.791666666666664,
+      "max": 38.833333333333336
+    },
+    "timing_scope": "only data in marker-bounded packets with >=16 bits",
+    "timing": {
+      "zero": {
+        "D0_HIGH_us": {
+          "min": 2.8333333333333335,
+          "median": 2.9166666666666665,
+          "max": 3.0,
+          "count": 5675
+        },
+        "D0_LOW_us": {
+          "min": 2.25,
+          "median": 2.3333333333333335,
+          "max": 2.4166666666666665,
+          "count": 5675
+        },
+        "period_us": {
+          "min": 5.166666666666667,
+          "median": 5.25,
+          "max": 5.25,
+          "count": 5675
+        }
+      },
+      "one": {
+        "D0_HIGH_us": {
+          "min": 4.833333333333333,
+          "median": 4.916666666666667,
+          "max": 5.0,
+          "count": 1133
+        },
+        "D0_LOW_us": {
+          "min": 5.416666666666667,
+          "median": 5.5,
+          "max": 5.583333333333333,
+          "count": 1133
+        },
+        "period_us": {
+          "min": 10.333333333333334,
+          "median": 10.416666666666666,
+          "max": 10.5,
+          "count": 1133
+        }
+      }
+    },
+    "bounded_high_low_bit_disagreements": 0,
+    "all_high_low_bit_disagreements": 0,
+    "max_HIGH_us": 5.0,
+    "max_LOW_us": 38.833333333333336,
+    "complete_400_frames": 0,
+    "full_to_full_us": null,
+    "bounded_pixel_counts": {
+      "283": 1
+    },
+    "bounded_headers": [
+      [
+        0,
+        1
+      ]
+    ],
+    "packets": [
+      {
+        "sample": 316174,
+        "duration_us": 41414.75,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 6808,
+        "pixels": 283,
+        "residual_bits": 0,
+        "matches_full_prefix": null
+      }
+    ]
+  },
+  {
+    "file": "test led gordijn.sr",
+    "sha256": "1eceb0f29ec3509e24819c16e75357e604119ffbf03b7a9942684002142fa716",
+    "samples": 1000000,
+    "duration_s": 0.08333333333333333,
+    "marker_LOW_us": {
+      "min": 38.75,
+      "median": 38.791666666666664,
+      "max": 38.833333333333336
+    },
+    "timing_scope": "only data in marker-bounded packets with >=16 bits",
+    "timing": {
+      "zero": {
+        "D0_HIGH_us": {
+          "min": 2.75,
+          "median": 2.9166666666666665,
+          "max": 3.0,
+          "count": 4299
+        },
+        "D0_LOW_us": {
+          "min": 2.25,
+          "median": 2.3333333333333335,
+          "max": 2.4166666666666665,
+          "count": 4299
+        },
+        "period_us": {
+          "min": 5.083333333333333,
+          "median": 5.166666666666667,
+          "max": 5.333333333333333,
+          "count": 4299
+        }
+      },
+      "one": {
+        "D0_HIGH_us": {
+          "min": 4.833333333333333,
+          "median": 4.916666666666667,
+          "max": 5.0,
+          "count": 1429
+        },
+        "D0_LOW_us": {
+          "min": 5.416666666666667,
+          "median": 5.5,
+          "max": 5.583333333333333,
+          "count": 1429
+        },
+        "period_us": {
+          "min": 10.333333333333334,
+          "median": 10.416666666666666,
+          "max": 10.5,
+          "count": 1429
+        }
+      }
+    },
+    "bounded_high_low_bit_disagreements": 0,
+    "all_high_low_bit_disagreements": 0,
+    "max_HIGH_us": 5.0,
+    "max_LOW_us": 38.833333333333336,
+    "complete_400_frames": 0,
+    "full_to_full_us": null,
+    "bounded_pixel_counts": {
+      "238": 1
+    },
+    "bounded_headers": [
+      [
+        0,
+        1
+      ]
+    ],
+    "packets": [
+      {
+        "sample": 208172,
+        "duration_us": 37296.0,
+        "header": [
+          0,
+          1
+        ],
+        "bits": 5728,
+        "pixels": 238,
+        "residual_bits": 0,
+        "matches_full_prefix": null
+      }
+    ]
+  }
+]

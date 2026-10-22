@@ -1,0 +1,1087 @@
+{
+  "cases": 152,
+  "actual_cpp_pixels": true,
+  "full_frame_triplets": 400,
+  "prefix_triplets": 259,
+  "headers_preserved": true,
+  "nonpayload_runs_unchanged": true,
+  "encoder_and_queue_unchanged": true,
+  "polarity": "drain inverted to gate, unchanged",
+  "cycle_ms_range": [
+    82.85641666666666,
+    108.11291666666666
+  ],
+  "max_ideal_edge_error_ns": 8.333333333333334,
+  "cases_detail": [
+    {
+      "mode": 5,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 86.27975,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 5,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 99.9775,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 5,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 86.27975,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 5,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 99.9775,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 5,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 86.27975,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 5,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 99.9775,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 5,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 86.27975,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 5,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 99.9775,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 6,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 83.16925,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 6,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 84.41783333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 6,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 83.16925,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 6,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 84.41783333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 6,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 83.16925,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 6,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 84.41783333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 6,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 83.16925,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 6,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 84.41783333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 7,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 83.23533333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 7,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 108.11291666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 7,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 83.23533333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 7,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 108.11291666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 7,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 83.23533333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 7,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 108.11291666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 7,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 83.23533333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 7,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 108.11291666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 8,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 86.27966666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 8,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 99.97583333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 8,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 86.28008333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 8,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 99.97558333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 8,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 86.2795,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 8,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 99.97033333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 8,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 86.28008333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 8,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 99.97525,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 9,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 83.98116666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 9,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 88.47733333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 9,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 83.98116666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 9,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 86.22933333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 9,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 83.98116666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 9,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 83.98,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 9,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 9,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 85.10575,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 10,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 84.18958333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 10,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 89.51841666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 10,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 84.18958333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 10,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 89.51841666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 10,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 84.18958333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 10,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 89.51841666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 10,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 84.148,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 10,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 89.31016666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 11,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 83.67375,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 11,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 88.57583333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 11,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 83.67375,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 11,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 88.57583333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 11,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 83.67375,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 11,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 88.57583333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 11,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 83.67375,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 11,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 88.57583333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 12,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 82.89791666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 12,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 83.0645,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 12,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 82.9815,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 12,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 83.48075,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 12,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 82.89833333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 12,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 83.06416666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 12,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 82.98058333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 12,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 83.48016666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 13,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 82.86675,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 13,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 83.05383333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 13,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 82.86683333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 13,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 83.10091666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 13,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 82.86675,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 13,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 83.3455,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 13,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 82.86683333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 13,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 83.26158333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 14,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 82.99091666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 14,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 86.20875,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 14,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 83.01733333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 14,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 86.4835,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 14,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 82.99083333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 14,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 86.06408333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 14,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 82.9705,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 14,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 85.9175,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 15,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 86.27575,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 15,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 99.95916666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 15,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 86.27575,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 15,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 99.95916666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 15,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 86.27575,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 15,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 99.95916666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 15,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 86.27575,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 15,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 99.95916666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 16,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 86.2795,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 16,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 99.96258333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 16,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 86.27916666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 16,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 99.96325,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 16,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 86.27433333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 16,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 99.9625,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 16,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 86.27716666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 16,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 99.97375,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 17,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 82.96083333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 17,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 83.79375,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 17,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 82.9605,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 17,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 84.00083333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 17,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 83.06458333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 17,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 85.34408333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 17,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 83.06475,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 17,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 85.56216666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 18,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 83.02258333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 18,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 90.93133333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 18,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 83.02258333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 18,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 90.93133333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 18,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 83.02258333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 18,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 91.74383333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 18,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 83.02258333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 18,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 92.02641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 19,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 19,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 84.35291666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 19,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 19,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 84.91408333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 19,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 19,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 84.85733333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 19,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 19,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 85.42816666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 20,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 86.28525,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 20,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 100.0025,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 20,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 86.28525,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 20,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 100.0025,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 20,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 86.28525,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 20,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 100.0025,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 20,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 86.28525,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 20,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 100.0025,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 21,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 21,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 21,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 21,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 21,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 21,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 21,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 21,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 82.85641666666666,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 22,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 86.28608333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 22,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 100.00491666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 22,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 86.28608333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 22,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 100.00491666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 22,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 86.28608333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 22,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 100.00491666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 22,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 86.28608333333334,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 22,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 100.00491666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 23,
+      "step": 0,
+      "level": 1,
+      "cycle_ms": 86.26608333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 23,
+      "step": 0,
+      "level": 31,
+      "cycle_ms": 99.91316666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 23,
+      "step": 1,
+      "level": 1,
+      "cycle_ms": 86.26608333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 23,
+      "step": 1,
+      "level": 31,
+      "cycle_ms": 99.91316666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 23,
+      "step": 8,
+      "level": 1,
+      "cycle_ms": 86.26608333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 23,
+      "step": 8,
+      "level": 31,
+      "cycle_ms": 99.91316666666667,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 23,
+      "step": 17,
+      "level": 1,
+      "cycle_ms": 86.26608333333333,
+      "edge_error_ns": 8.333333333333334
+    },
+    {
+      "mode": 23,
+      "step": 17,
+      "level": 31,
+      "cycle_ms": 99.91316666666667,
+      "edge_error_ns": 8.333333333333334
+    }
+  ],
+  "not_verified": [
+    "Physical WiFi/RMT coexistence",
+    "Phone connectivity",
+    "Real memory usage after WiFi startup",
+    "Electrical timing on hardware"
+  ]
+}

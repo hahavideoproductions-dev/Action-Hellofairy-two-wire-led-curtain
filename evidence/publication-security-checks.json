@@ -1,0 +1,25 @@
+{
+  "publication_only": true,
+  "working_files_unchanged": true,
+  "working_files_checked": 50,
+  "no_flashing_or_runtime_config_changes": true,
+  "saved_phone_password_explains_no_prompt": true,
+  "old_shared_password_removed_from_publication": true,
+  "private_local_headers_removed_after_compile": true,
+  "wifi_config_guard_tests_passed": 11,
+  "compiler_core": "Arduino-ESP32 3.3.12",
+  "compilation": {
+    "esp32c3": {
+      "passed": true,
+      "app_bytes": 1254571,
+      "static_global_bytes": 39288
+    },
+    "esp32": {
+      "passed": true,
+      "app_bytes": 1186121,
+      "static_global_bytes": 49360
+    }
+  },
+  "hardware_test_of_wifi_patch": false,
+  "research_capture_files_deleted": 0
+}

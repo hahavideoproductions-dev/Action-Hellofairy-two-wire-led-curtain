@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="title desc">
+<title id="title">Observed drain pulse coding</title>
+<desc id="desc">Zero uses two short halves, one uses two long halves. Typical medians from original captures; not tolerance limits.</desc>
+<rect width="800" height="400" fill="#101827"/>
+<g font-family="sans-serif" fill="#eef4ff"><text x="30" y="35" font-size="23">Observed drain symbols: variable bit duration</text><text x="30" y="60" font-size="14">HIGH then LOW form one bit; gate polarity is inverted.</text>
+<text x="30" y="130" font-size="21">Bit 0</text>
+<path d="M 170,150 H 180 V 110 H 311.265 V 150 H 416.250 V 110" fill="none" stroke="#6ce0bd" stroke-width="3"/>
+<text x="188" y="98" font-size="16">HIGH 2.917 µs</text>
+<text x="319.265" y="178" font-size="16">LOW 2.333 µs</text>
+<text x="180" y="202" font-size="14">Total 5.250 µs</text>
+<text x="30" y="265" font-size="21">Bit 1</text>
+<path d="M 170,285 H 180 V 245 H 401.265 V 285 H 648.765 V 245" fill="none" stroke="#6ce0bd" stroke-width="3"/>
+<text x="188" y="233" font-size="16">HIGH 4.917 µs</text>
+<text x="409.265" y="313" font-size="16">LOW 5.500 µs</text>
+<text x="180" y="337" font-size="14">Total 10.417 µs</text>
+<text x="30" y="385" font-size="14">Typical captured medians, not specified receiver timing limits. Same horizontal scale for both bits.</text></g></svg>

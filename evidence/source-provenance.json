@@ -1,0 +1,130 @@
+{
+  "files": [
+    {
+      "file": "firmware/esp32/led_gordijn_signal_lab_v13/capture_data.h",
+      "source_set": "original classic V13",
+      "sha256": "a7e622debdc39cbeefc23e654e406fecf308aebd12c0999c7eb961ca80a8cc56",
+      "original_sha256": "a7e622debdc39cbeefc23e654e406fecf308aebd12c0999c7eb961ca80a8cc56",
+      "publication_changed": false
+    },
+    {
+      "file": "firmware/esp32/led_gordijn_signal_lab_v13/compile_checks.h",
+      "source_set": "original classic V13",
+      "sha256": "ee36a0fa5483f76038dc6e423e8062c4cd4a941243d92ddc9afdd4daf6bfccc0",
+      "original_sha256": "ee36a0fa5483f76038dc6e423e8062c4cd4a941243d92ddc9afdd4daf6bfccc0",
+      "publication_changed": false
+    },
+    {
+      "file": "firmware/esp32/led_gordijn_signal_lab_v13/led_gordijn_signal_lab_v13.ino",
+      "source_set": "original classic V13",
+      "sha256": "ce397f7eb765ab7d4436636b2c72468ed7737bcac4ec36c6ea26f81454678df3",
+      "original_sha256": "4cbabb31f2aabab2d5d17362da9429ff19faa56374c9982d9b20499c195221c3",
+      "publication_changed": true,
+      "publication_change": "WiFi-only publication hardening: local config or explicit WPA2 fail-closed AP initialization"
+    },
+    {
+      "file": "firmware/esp32/led_gordijn_signal_lab_v13/network_config.h",
+      "source_set": "original classic V13",
+      "sha256": "d906d038ad5f278a7190632fe30b9773817152f0ee779c52048fb494d37ca282",
+      "original_sha256": "8d0174ac678beaf4cfb76537e4ab089cfce9e43047e21fc4c89fbf1646200f0e",
+      "publication_changed": true,
+      "publication_change": "WiFi-only publication hardening: local config or explicit WPA2 fail-closed AP initialization"
+    },
+    {
+      "file": "firmware/esp32/led_gordijn_signal_lab_v13/pixel_patterns.h",
+      "source_set": "original classic V13",
+      "sha256": "22d0f329d5e753caebcd5975ac63a5a6cfc63c31b247a455aa578908b37520ba",
+      "original_sha256": "22d0f329d5e753caebcd5975ac63a5a6cfc63c31b247a455aa578908b37520ba",
+      "publication_changed": false
+    },
+    {
+      "file": "firmware/esp32/led_gordijn_signal_lab_v13/pixel_protocol.h",
+      "source_set": "original classic V13",
+      "sha256": "49d2d58569df551058899da98279cb216d029b7ee38b75af484954ef52cb7f13",
+      "original_sha256": "49d2d58569df551058899da98279cb216d029b7ee38b75af484954ef52cb7f13",
+      "publication_changed": false
+    },
+    {
+      "file": "firmware/esp32/led_gordijn_signal_lab_v13/replay_timing.h",
+      "source_set": "original classic V13",
+      "sha256": "0adb6fd21417875d04d18828624ad1089cb5a3a34b98cd0930ec8a02d78954e6",
+      "original_sha256": "0adb6fd21417875d04d18828624ad1089cb5a3a34b98cd0930ec8a02d78954e6",
+      "publication_changed": false
+    },
+    {
+      "file": "firmware/esp32/led_gordijn_signal_lab_v13/web_page.h",
+      "source_set": "original classic V13",
+      "sha256": "1aebb20b9da3a1086d96b653ff3c20227d6948a90a083c3110c0fc584371e17c",
+      "original_sha256": "1aebb20b9da3a1086d96b653ff3c20227d6948a90a083c3110c0fc584371e17c",
+      "publication_changed": false
+    },
+    {
+      "file": "firmware/esp32c3/led_gordijn_signal_lab_v13_c3/capture_data.h",
+      "source_set": "validated C3 port",
+      "sha256": "a7e622debdc39cbeefc23e654e406fecf308aebd12c0999c7eb961ca80a8cc56",
+      "original_sha256": "a7e622debdc39cbeefc23e654e406fecf308aebd12c0999c7eb961ca80a8cc56",
+      "publication_changed": false
+    },
+    {
+      "file": "firmware/esp32c3/led_gordijn_signal_lab_v13_c3/compile_checks.h",
+      "source_set": "validated C3 port",
+      "sha256": "ee36a0fa5483f76038dc6e423e8062c4cd4a941243d92ddc9afdd4daf6bfccc0",
+      "original_sha256": "ee36a0fa5483f76038dc6e423e8062c4cd4a941243d92ddc9afdd4daf6bfccc0",
+      "publication_changed": false
+    },
+    {
+      "file": "firmware/esp32c3/led_gordijn_signal_lab_v13_c3/led_gordijn_signal_lab_v13_c3.ino",
+      "source_set": "validated C3 port",
+      "sha256": "71ef82a37c86ffec39886d6837ee16414f3a44cc37f9ed7355609312fdeba513",
+      "original_sha256": "2c770bd8b62644a1f14f5cbc66c7886ed3c9e7c7747c19a06b9cc210ab589447",
+      "publication_changed": true,
+      "publication_change": "WiFi-only publication hardening: local config or explicit WPA2 fail-closed AP initialization"
+    },
+    {
+      "file": "firmware/esp32c3/led_gordijn_signal_lab_v13_c3/network_config.h",
+      "source_set": "validated C3 port",
+      "sha256": "d906d038ad5f278a7190632fe30b9773817152f0ee779c52048fb494d37ca282",
+      "original_sha256": "8d0174ac678beaf4cfb76537e4ab089cfce9e43047e21fc4c89fbf1646200f0e",
+      "publication_changed": true,
+      "publication_change": "WiFi-only publication hardening: local config or explicit WPA2 fail-closed AP initialization"
+    },
+    {
+      "file": "firmware/esp32c3/led_gordijn_signal_lab_v13_c3/pixel_patterns.h",
+      "source_set": "validated C3 port",
+      "sha256": "22d0f329d5e753caebcd5975ac63a5a6cfc63c31b247a455aa578908b37520ba",
+      "original_sha256": "22d0f329d5e753caebcd5975ac63a5a6cfc63c31b247a455aa578908b37520ba",
+      "publication_changed": false
+    },
+    {
+      "file": "firmware/esp32c3/led_gordijn_signal_lab_v13_c3/pixel_protocol.h",
+      "source_set": "validated C3 port",
+      "sha256": "49d2d58569df551058899da98279cb216d029b7ee38b75af484954ef52cb7f13",
+      "original_sha256": "49d2d58569df551058899da98279cb216d029b7ee38b75af484954ef52cb7f13",
+      "publication_changed": false
+    },
+    {
+      "file": "firmware/esp32c3/led_gordijn_signal_lab_v13_c3/replay_timing.h",
+      "source_set": "validated C3 port",
+      "sha256": "0adb6fd21417875d04d18828624ad1089cb5a3a34b98cd0930ec8a02d78954e6",
+      "original_sha256": "0adb6fd21417875d04d18828624ad1089cb5a3a34b98cd0930ec8a02d78954e6",
+      "publication_changed": false
+    },
+    {
+      "file": "firmware/esp32c3/led_gordijn_signal_lab_v13_c3/web_page.h",
+      "source_set": "validated C3 port",
+      "sha256": "1aebb20b9da3a1086d96b653ff3c20227d6948a90a083c3110c0fc584371e17c",
+      "original_sha256": "1aebb20b9da3a1086d96b653ff3c20227d6948a90a083c3110c0fc584371e17c",
+      "publication_changed": false
+    }
+  ],
+  "copies_byte_identical": false,
+  "unchanged_scope": "All timing/protocol/pixel/animation/web-page headers; sketch code outside setupWeb plus the needed esp_wifi include",
+  "protected_sketch_prefix_sha256": {
+    "esp32": "f4aaf4d76329e6b0c3fa7d777cf2a8d98eb24e7f219db3d6a8357c24db56e629",
+    "esp32c3": "45b8ecc35681ff81315af230edabb6341e926152548853763f711a1b7a819cff"
+  },
+  "publication_added_files": [
+    "firmware/esp32/led_gordijn_signal_lab_v13/network_config.example.h",
+    "firmware/esp32c3/led_gordijn_signal_lab_v13_c3/network_config.example.h"
+  ]
+}
