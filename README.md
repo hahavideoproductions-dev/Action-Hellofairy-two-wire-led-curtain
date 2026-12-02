@@ -73,3 +73,22 @@ Read [Wi-Fi setup and security](docs/WIFI_SECURITY.md) and the [publication audi
 ## License
 
 Project-authored code, documentation and contributed measurement data are provided under the [MIT License](LICENSE). External publications and manufacturer documentation retain their own rights; they are linked, not relicensed. See [provenance and publication notes](docs/PROVENANCE.md).
+
+## Community Projects
+
+### WLED Integration — by devBioS
+
+[WLED Hello Fairy 2-wire](https://github.com/devBioS/WLED-hellofairy)
+
+Community-developed WLED 16.0.1 fork that adds native support for the Action Hello Fairy 400-pixel LED curtain.
+
+The implementation is based on the reverse-engineered protocol, signal captures, and ESP32 reference firmware from this project.
+
+**Features:**
+- Native Hello Fairy 2-wire LED output
+- 20×20 RGB matrix support
+- WLED effects, presets, and playlists
+- Art-Net, sACN, and DDP integration
+- Tested on ESP32-WROOM-32
+
+Many thanks to [devBioS](https://github.com/devBioS) for bringing Hello Fairy support to WLED!
